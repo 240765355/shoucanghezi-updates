@@ -4,7 +4,7 @@
 
 **[⬇️ 下载最新版 APK（1.0）](https://raw.githubusercontent.com/240765355/shoucanghezi-updates/main/shoucanghezi.apk)**
 
-> 系统要求：Android 5.0 或更高。鸿蒙 NEXT（5/6/7）装不了 APK，请用安卓手机。
+> 系统要求：Android 5.0 或更高。
 
 | 首页（列表） | 首页（网格） | 视频解析 |
 |---|---|---|
